@@ -9,3 +9,5 @@ foreach ($key in $RootKey) {
   date | ft DateTime -HideTableHeaders;
 }
 </pre>
+
+#Tips #Registory
